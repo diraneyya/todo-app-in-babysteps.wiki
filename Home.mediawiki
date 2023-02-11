@@ -1,0 +1,44 @@
+== Project Babystep Wiki ==
+
+''The purpose of this wiki is to allow everyone to contribute tests/code for each one of the babysteps in the educational project.''
+
+== Tests ==
+
+Tests are explanations of how can we, as humans, after clicking ''preview babystep in browser'', ensure that what was coded in the babystep actually worked, or worked in the way we expect it to.
+
+=== Examples ===
+
+* I check the element tree in the developer tools in the browser ...
+* I use the console to check if a certain variables/constant exists, and check its contents ...
+* I use the console to call a function ...
+* I create a breakpoint in the sources tab in the developer tools in the browser at a specific location in the code, then interact with the page in a manner that is understood to halt the execution of the code if my understanding of how the code works is correct, if not, then the code did not work as expected (e.g. testing a click handler)
+
+=== List of wiki articles ===
+
+This is a list of upcoming articles (made by you!) on the testing possibilities of the different babysteps in the todo-list educational app.
+
+[[test1|Babystep 1 test ideas]] | [[test2|Babystep 2 test ideas]] | [[test3|Babystep 3 test ideas]] | [[test4|Babystep 4 test ideas]] | [[test5|Babystep 5 test ideas]] | [[test6|Babystep 6 test ideas]] | [[test7|Babystep 7 test ideas]] | [[test8|Babystep 8 test ideas]] | [[test9|Babystep 9 test ideas]] | [[test10|Babystep 10 test ideas]] | [[test11|Babystep 11 test ideas]] | [[test12|Babystep 12 test ideas]] | [[test13|Babystep 13 test ideas]] | [[test14|Babystep 14 test ideas]] | [[test15|Babystep 15 test ideas]] | [[test16|Babystep 16 test ideas]] | [[test17|Babystep 17 test ideas]] | [[test18|Babystep 18 test ideas]] | [[test19|Babystep 19 test ideas]] | [[test20|Babystep 20 test ideas]] | [[test21|Babystep 21 test ideas]] | [[test22|Babystep 22 test ideas]] | [[test23|Babystep 23 test ideas]] | [[test24|Babystep 24 test ideas]] | [[test25|Babystep 25 test ideas]] | [[test26|Babystep 26 test ideas]] | [[test27|Babystep 27 test ideas]] | [[test28|Babystep 28 test ideas]] | [[test29|Babystep 29 test ideas]] | [[test30|Babystep 30 test ideas]] | [[test31|Babystep 31 test ideas]] | [[test32|Babystep 32 test ideas]]
+
+== Code ==
+
+There are many ways to do the same thing in browsers. The more we learn about the different ways something can be done, the more we understand it, and the more we master the craft of building software.
+
+
+=== Examples ===
+
+* instead of using the the "innerHTML" property, someone might decide they want to use "appendChild"
+* instead of using the "onclick" HTML attribute, someone might want to do this from JavaScript using:
+** the "onclick" property
+** the "addEventListener" method
+
+=== List of wiki articles ===
+
+This is a list of upcoming articles (made by you!) on the different coding possibilities of the different babysteps in the todo-list educational app.
+
+[[code1|Babystep 1 code ideas]] | [[code2|Babystep 2 code ideas]] | [[code3|Babystep 3 code ideas]] | [[code4|Babystep 4 code ideas]] | [[code5|Babystep 5 code ideas]] | [[code6|Babystep 6 code ideas]] | [[code7|Babystep 7 code ideas]] | [[code8|Babystep 8 code ideas]] | [[code9|Babystep 9 code ideas]] | [[code10|Babystep 10 code ideas]] | [[code11|Babystep 11 code ideas]] | [[code12|Babystep 12 code ideas]] | [[code13|Babystep 13 code ideas]] | [[code14|Babystep 14 code ideas]] | [[code15|Babystep 15 code ideas]] | [[code16|Babystep 16 code ideas]] | [[code17|Babystep 17 code ideas]] | [[code18|Babystep 18 code ideas]] | [[code19|Babystep 19 code ideas]] | [[code20|Babystep 20 code ideas]] | [[code21|Babystep 21 code ideas]] | [[code22|Babystep 22 code ideas]] | [[code23|Babystep 23 code ideas]] | [[code24|Babystep 24 code ideas]] | [[code25|Babystep 25 code ideas]] | [[code26|Babystep 26 code ideas]] | [[code27|Babystep 27 code ideas]] | [[code28|Babystep 28 code ideas]] | [[code29|Babystep 29 code ideas]] | [[code30|Babystep 30 code ideas]] | [[code31|Babystep 31 code ideas]] | [[code32|Babystep 32 code ideas]]
+
+
+
+
+
+
